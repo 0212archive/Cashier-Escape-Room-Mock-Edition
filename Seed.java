@@ -80,7 +80,7 @@ public class Seed {
         String title = head.substring(head.indexOf(": ") + 2).trim();
         String body = text.substring(nl + 1).trim()
                 .replaceAll("(?m)^(Pelapor|Penulis): @", "$1: ");
-        return new String[]{title, body + "\n\n(Data latihan: nama pengguna fiktif.)\n"};
+        return new String[]{title, body + "\n"};
     }
 
     static List<Path> files(String dir, String prefix) throws IOException {
