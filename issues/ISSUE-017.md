@@ -1,8 +1,6 @@
-# Issue #17: Usul: simpan dan muat katalog dari file CSV
+# Issue #17: Data hilang tiap aplikasi ditutup
 
 Pelapor: @qori-z
 Status: open
 
-Katalog sekarang hilang tiap aplikasi ditutup. Mohon ada `save katalog.csv`
-dan `load katalog.csv`. Perlu menangani koma di nama barang, encoding UTF-8,
-dan baris rusak tanpa membuat aplikasi crash.
+Setiap aku tutup aplikasinya, katalog dan keranjang hilang, harus ngetik ulang. Bisa disimpan ke file? Nama barang kadang ada komanya, semoga aman.

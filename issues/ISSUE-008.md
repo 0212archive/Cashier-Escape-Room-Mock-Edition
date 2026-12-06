@@ -1,10 +1,8 @@
-# Issue #8: Format rupiah salah: Rp1.005 tampil Rp1.5
+# Issue #8: Harga kopi tampil Rp32.50, harusnya Rp32.050
 
 Pelapor: @hendra-l
 Status: open
 
-`Money.format(1005)` menghasilkan `Rp1.5`. `Money.format(1000000)` menghasilkan
-`Rp1.0.0`. Nilai tanpa nol di tengah (mis. 1500) tampil benar, makanya
-tidak ketahuan di struk contoh.
+Di katalog, harga kopi tampil "Rp32.50". Harusnya Rp32.050, kan? Di struk juga sama. Harga lain kayaknya aman.
 
-OS: Windows 11, JDK 17.
+Windows 11.

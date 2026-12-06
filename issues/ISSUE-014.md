@@ -1,9 +1,8 @@
-# Issue #14: find() mengembalikan 'SKU tidak ada' untuk barang yang baru ditambahkan
+# Issue #14: Barang yang kemarin ada, sekarang nggak ada di daftar
 
 Pelapor: @nina-r
 Status: open
 
-Setelah `catalog.add(new Item("A1", ...))` sebanyak 4 kali, `catalog.find("A1")`
-melempar `NoSuchElementException`. Tiga barang pertama aman.
+Barang beras kemarin ada di katalog, sekarang nggak ada. Aku nggak ngapus apa-apa. Tiga barang lain juga hilang, tinggal kopi. Aneh.
 
-OS: Windows 10, JDK 17.
+Windows 10.

@@ -1,10 +1,8 @@
-# Issue #11: MyHashMap.keys() mengembalikan urutan acak
+# Issue #11: Urutan keys() di MyHashMap berantakan
 
 Pelapor: @kiki-a
 Status: open
 
-`keys()` pada `MyHashMap` tidak terurut dan urutannya berubah setelah saya
-menambah beberapa kunci lagi. Seharusnya selalu urut sesuai penambahan atau
-alfabet. Ini bug, kan?
+Waktu aku print isi keys() dari MyHashMap, urutannya acak dan berubah setelah aku nambah beberapa data lagi. Aku kira harusnya urut. Ini bug bukan?
 
-OS: Windows 11, JDK 17.
+Windows 11.

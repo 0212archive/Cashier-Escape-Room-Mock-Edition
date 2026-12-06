@@ -1,16 +1,8 @@
-# Issue #5: MyQueue kehilangan elemen setelah pernah kosong
+# Issue #5: Antrian bilang ada 1 yang nunggu, tapi pas dilayani error
 
 Pelapor: @rina-p
 Status: open
 
-```java
-MyQueue<Integer> q = new MyQueue<>();
-q.enqueue(1);
-q.dequeue();
-q.enqueue(2);
-q.isEmpty();   // true?! padahal baru enqueue 2
-```
-Di aplikasi: setelah menu 7 (Checkout) dan menu 8 (Layani antrian) sekali, Checkout
-berikutnya menambah hitungan antrian tetapi saat dilayani muncul Error.
+Aku coba checkout (7), lalu layani antrian (8), semuanya lancar. Terus aku belanja lagi, checkout lagi, di atas tertulis "Antrian: 1". Tapi pas aku pilih 8 muncul "Error: antrian kosong".
 
-OS: Windows 10, JDK 17.
+Jadi antriannya ada atau nggak sih? Windows 10.

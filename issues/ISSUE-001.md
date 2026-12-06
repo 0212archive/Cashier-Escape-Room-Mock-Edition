@@ -1,17 +1,8 @@
-# Issue #1: HashMap.remove() tidak mengurangi size()
+# Issue #1: Hitungan barang di katalog nggak turun padahal sudah dihapus
 
 Pelapor: @andi-w
 Status: open
 
-Saya coba hapus kunci dari `MyHashMap`, tapi `size()` tidak berkurang.
+Halo, aku pakai kode MyHashMap buat tugas kecil. Habis aku hapus satu barang, angka jumlah barangnya masih sama seperti sebelum dihapus. Barangnya sendiri sih sudah nggak bisa dicari lagi, cuma angka jumlahnya yang nggak turun.
 
-Langkah:
-```java
-MyMap<String,Integer> m = new MyHashMap<>();
-m.put("a", 1); m.put("b", 2);
-m.remove("a");
-System.out.println(m.size());
-```
-Diharapkan: `1`. Sebenarnya: `2`.
-
-OS: Windows 11, JDK 17.
+Aku nggak tahu salahnya di mana. Pakai Windows.

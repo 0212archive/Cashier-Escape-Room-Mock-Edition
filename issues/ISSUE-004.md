@@ -1,12 +1,8 @@
-# Issue #4: AvlMap tidak seimbang untuk urutan 1, 3, 2
+# Issue #4: Pohon AVL-nya kayaknya miring, bukan seimbang
 
 Pelapor: @dewi-k
 Status: open
 
-Mohon dicek: memasukkan 1, 3, 2 ke `AvlMap` menghasilkan `height()` = 3.
-Pohon AVL dengan 3 node semestinya tingginya 2.
+Aku iseng ngecek AvlMap. Masukin angka 1, 3, 2 lalu lihat tinggi pohonnya, hasilnya 3. Kata materi kuliah harusnya 2 kalau seimbang. Kalau urutannya 3, 1, 2 hasilnya 2 (benar).
 
-Insert urutan lain (mis. 3, 1, 2) tingginya benar, jadi ini hanya terjadi
-untuk pola tertentu. Untuk 127 kunci tingginya juga melebihi batas AVL.
-
-OS: Ubuntu 24.04, JDK 17.
+Jadi kayaknya ada kasus tertentu yang kelewat, tapi aku nggak paham bagian mana.

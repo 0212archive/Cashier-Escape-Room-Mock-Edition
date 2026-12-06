@@ -1,8 +1,6 @@
-# Issue #18: Usul: diskon per kategori barang
+# Issue #18: Bisa diskon beda-beda per jenis barang?
 
 Pelapor: @rudi-b
 Status: open
 
-Mohon `Item` punya kategori dan diskon bisa diatur per kategori (misal
-sembako 5%, elektronik 15%). Perlu mengubah `Cart.total()`, struk, dan
-perintah `discount`.
+Sekarang cuma bisa satu diskon buat semua barang. Aku maunya beda: misalnya sembako 5%, yang lain 10%. Bisa?

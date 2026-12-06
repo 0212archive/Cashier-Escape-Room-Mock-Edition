@@ -1,9 +1,8 @@
-# Issue #15: Diskon 10% atas Rp150 menghasilkan Rp140, bukan Rp135
+# Issue #15: Hitungan diskon di struk kayaknya salah
 
 Pelapor: @omar-f
 Status: open
 
-Hitung manual: 150 - 10% = 135. Aplikasi mencetak TOTAL Rp140 di struk.
-Terjadi juga untuk Rp350 diskon 30%.
+Total di struk setelah diskon kayaknya nggak pas. Aku cek di kalkulator beda 5 rupiah. Tanpa diskon sih benar.
 
-OS: macOS 13, JDK 17.
+Mac.

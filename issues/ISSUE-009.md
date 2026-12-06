@@ -1,15 +1,8 @@
-# Issue #9: Total setelah diskon salah untuk subtotal yang bukan kelipatan 100
+# Issue #9: Total pakai diskon beda 5 rupiah dari hitungan di HP saya
 
 Pelapor: @intan-s
 Status: open
 
-Subtotal Rp150, diskon 10%: seharusnya Rp135, di aplikasi Rp140.
+Aku beli 3 kopi lalu kasih diskon 10%. Di struk total Rp86.540. Aku hitung di kalkulator HP dapatnya 86.535. Selisih 5 rupiah, kecil sih, tapi kasir bisa ribut.
 
-```java
-cart.add("X", 1);          // harga 150
-cart.setDiscountPercent(10);
-cart.total();              // 140
-```
-Kalau subtotalnya kelipatan 100, hasilnya benar.
-
-OS: Ubuntu 22.04, JDK 17.
+Kalau tanpa diskon hitungannya benar. Ubuntu.

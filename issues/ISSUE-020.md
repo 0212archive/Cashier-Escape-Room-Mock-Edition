@@ -1,7 +1,6 @@
-# Issue #20: Tambahkan emoji di struk biar lebih menarik
+# Issue #20: Struknya polos, tambah emoji dong
 
 Pelapor: @tono-v
 Status: open
 
-Struknya polos. Bagaimana kalau ditambah emoji keranjang dan tanda terima
-kasih di akhir? Pasti pelanggan senang.
+Struknya polos banget. Boleh ditambah emoji keranjang atau tulisan lucu di akhir? Biar pelanggan senang.

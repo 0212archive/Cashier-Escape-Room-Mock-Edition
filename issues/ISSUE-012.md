@@ -1,9 +1,8 @@
-# Issue #12: Format rupiah seharusnya pakai koma, bukan titik
+# Issue #12: Harga pakai titik, di tempat kami pakai koma
 
 Pelapor: @lisa-n
 Status: open
 
-Struk menampilkan `Rp17.500`. Di Excel saya, ribuan dipisah koma, jadi
-seharusnya `Rp17,500`. Tolong diperbaiki.
+Harga di struk pakai titik (Rp17.500). Di tempat kami biasanya pakai koma (Rp17,500). Bisa diganti? Menurutku format ini salah.
 
-OS: macOS 14, JDK 21.
+Mac.

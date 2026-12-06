@@ -1,14 +1,8 @@
-# Issue #7: quickSort tidak mengurutkan elemen terakhir sebagian segmen
+# Issue #7: Hasil quickSort ada angka yang nyasar
 
 Pelapor: @gita-m
 Status: open
 
-`Sorter.quickSort` memberi hasil hampir terurut tapi ada dua elemen bertukar.
+Aku coba quickSort ke 10 angka: 9 3 7 1 8 2 6 4 5 0. Hasilnya hampir terurut tapi 8 dan 7 ketukar: [0, 1, 2, 3, 4, 5, 6, 8, 7, 9]. Merge sort-nya normal-normal aja.
 
-```java
-Integer[] a = {9,3,7,1,8,2,6,4,5,0};
-Sorter.quickSort(a, Comparator.naturalOrder());
-// [0, 1, 2, 3, 4, 5, 6, 8, 7, 9]
-```
-
-OS: macOS 13, JDK 17.
+Kadang urut sempurna, kadang nggak, aku bingung. Mac.

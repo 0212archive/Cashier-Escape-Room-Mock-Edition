@@ -18,7 +18,7 @@ public class Main {
         catalog.add(new Item("A1", "Beras 5kg", 68000, 20));
         catalog.add(new Item("B2", "Minyak 1L", 17500, 30));
         catalog.add(new Item("C3", "Gula 1kg", 17500, 25));
-        catalog.add(new Item("D4", "Kopi 200g", 32000, 10));
+        catalog.add(new Item("D4", "Kopi 200g", 32050, 10));
         Cart cart = new Cart(catalog);
         OrderQueue orders = new OrderQueue();
 

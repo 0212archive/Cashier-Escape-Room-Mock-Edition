@@ -1,8 +1,6 @@
-# Issue #16: Usul: tambah Red-Black Tree sebagai implementasi MyMap ketiga
+# Issue #16: Bisa ditambah pohon merah-hitam (red-black tree)?
 
 Pelapor: @putri-d
 Status: open
 
-Tolong tambahkan `RbtMap` agar bisa dibandingkan dengan AVL. Harus mendukung
-`put`, `get`, `remove`, `keys` terurut, dan tes properti (warna merah tidak
-berurutan, black-height sama). Kalau bisa disertai benchmark.
+Buat tugas aku butuh bandingin AVL dengan red-black tree. Bisa nggak ditambah satu lagi di repo ini? Minimal bisa tambah, cari, hapus, dan datanya tetap urut.
