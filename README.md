@@ -21,7 +21,8 @@ dikirim dari fork masing-masing ke repo asli.
 ## Gameplay
 
 1. Fork repo ini ke akun GitHub pribadi.
-2. Clone fork-nya, buat branch baru dari `main`, lalu edit kode dan tambah tes.
+2. Clone fork-nya, buat **branch baru per task** dari `main` (mis.
+   `bugfix/hashmap-remove-size`), lalu edit kode dan tambah tes.
 3. Push branch ke fork-nya, lalu kirim **pull request** dari fork ke repo
    asli yang menutup (closes) satu atau lebih issue.
 4. boleh juga buat **counter PR** terhadap PR lama — perbaiki dengan cara
@@ -55,7 +56,7 @@ Lengkapnya ada di `CONTRIBUTING.md`. Ringkasan:
 
 ## Tugas
 
-Tugas nyata adalah ngedit kode: buat branch dari `main`, perbaiki bug, tambah
-tes, lalu kirim pull request yang menutup (closes) satu atau lebih issue. Boleh
-juga buat counter PR terhadap PR lama — perbaiki dengan cara berbeda atau
-batasi cakupan perubahan.
+Tugas nyata adalah ngedit kode: buat **branch baru per task** dari `main`,
+perbaiki bug, tambah tes, lalu kirim pull request yang menutup (closes) satu
+atau lebih issue. Boleh juga buat counter PR terhadap PR lama — perbaiki dengan
+cara berbeda atau batasi cakupan perubahan.
