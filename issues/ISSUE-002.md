@@ -3,8 +3,8 @@
 Pelapor: @siti-r
 Status: open
 
-Menjalankan `java Build.java run` lalu mengetik `add A1 2` selalu gagal dengan
-`SKU tidak ada: A1`, padahal A1 ada di katalog bawaan (4 barang).
+Menjalankan `java Build.java run` lalu memilih menu 1 (Lihat katalog) hanya menampilkan
+1 barang, padahal katalog bawaan berisi 4 barang. Barang yang tidak tampil tidak bisa dibeli.
 
 Kalau saya masukkan 100 kunci ke `MyHashMap` lalu `get` satu per satu, sebagian
 mengembalikan `null`. Sepertinya terjadi setelah tabel membesar.

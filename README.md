@@ -13,7 +13,10 @@ Butuh JDK 17 atau lebih baru (bukan JRE). Tanpa Maven, tanpa dependensi.
 Jalankan dari root repo, perintahnya sama di Windows, macOS, dan Linux:
 
     java Build.java test      # kompilasi dan jalankan semua tes
-    java Build.java run       # jalankan aplikasi terminal
+    java Build.java run       # jalankan aplikasi kasir (menu angka)
+
+Di aplikasi cukup ketik nomor menu lalu Enter (1 = Lihat katalog, 2 = Tambah
+barang, ... 0 = Keluar). Memilih barang juga dengan nomor, bukan mengetik teks.
 
 Catatan: `keys()` pada `MyHashMap` tidak dijamin berurutan. Untuk urutan
 menaik pakai `AvlMap`.

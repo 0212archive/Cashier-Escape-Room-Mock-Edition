@@ -10,7 +10,7 @@ q.dequeue();
 q.enqueue(2);
 q.isEmpty();   // true?! padahal baru enqueue 2
 ```
-Di aplikasi: setelah `checkout` pertama dan `serve`, `checkout` berikutnya
-tidak pernah muncul di antrian.
+Di aplikasi: setelah menu 7 (Checkout) dan menu 8 (Layani antrian) sekali, Checkout
+berikutnya menambah hitungan antrian tetapi saat dilayani muncul Error.
 
 OS: Windows 10, JDK 17.
