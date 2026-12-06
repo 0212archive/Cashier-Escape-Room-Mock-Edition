@@ -1,0 +1,25 @@
+# Toko Mock (repositori latihan code review)
+
+Aplikasi kasir terminal kecil dengan struktur data buatan sendiri
+(`MyHashMap`, `AvlMap`, `MyStack`, `MyQueue`) dan sorting buatan sendiri
+(merge, quick, bubble). Uang selalu dalam rupiah bulat (`long`).
+
+Ini versi **mock**: 20 issue di folder `issues/` dan 10 pull request di
+folder `prs/` (tiap PR punya branch `pr-001` ... `pr-010`).
+
+## Menjalankan
+
+Butuh JDK 17 atau lebih baru (bukan JRE). Tanpa Maven, tanpa dependensi.
+Jalankan dari root repo, perintahnya sama di Windows, macOS, dan Linux:
+
+    java Build.java test      # kompilasi dan jalankan semua tes
+    java Build.java run       # jalankan aplikasi terminal
+
+Catatan: `keys()` pada `MyHashMap` tidak dijamin berurutan. Untuk urutan
+menaik pakai `AvlMap`.
+
+## Tugas
+
+Telaah issue dan PR. Untuk tiap PR, tentukan: terima, tolak, atau minta
+perubahan, dan dukung dengan bukti (tes yang gagal, kasus uji, atau
+penjelasan). Aturan struktur data buatan sendiri ada di `CONTRIBUTING.md`.
