@@ -5,7 +5,7 @@ Aplikasi kasir terminal kecil dengan struktur data buatan sendiri
 (merge, quick, bubble). Uang selalu dalam rupiah bulat (`long`).
 
 Ini versi **mock**: 20 issue di folder `issues/` dan 10 pull request di
-folder `prs/` (tiap PR punya branch `pr-001` ... `pr-010`).
+folder `prs/` (tiap PR punya branch bernama konvensional, mis. `bugfix/hashmap-remove-size`).
 
 ## Menjalankan
 
