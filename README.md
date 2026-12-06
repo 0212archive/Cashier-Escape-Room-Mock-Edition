@@ -14,11 +14,16 @@ Peserta adalah **kontributor biasa**, bukan maintainer. Tidak memelihara
 repo dan tidak memutuskan kebijakan repositori, tapi **berhak ngedit kode dan
 membuat pull request**.
 
+Karena bukan contributor internal, wajib **fork** repo ini dulu ke akun
+GitHub pribadi, baru clone fork-nya dan ngedit di sana. Pull request
+dikirim dari fork masing-masing ke repo asli.
+
 ## Gameplay
 
-1. Buka issue di `issues/` atau lihat PR yang sudah ada di `prs/`.
-2. Clone repo, buat branch baru dari `main`, lalu edit kode dan tambah tes.
-3. Kirim **pull request** yang menutup (closes) satu atau lebih issue.
+1. Fork repo ini ke akun GitHub pribadi.
+2. Clone fork-nya, buat branch baru dari `main`, lalu edit kode dan tambah tes.
+3. Push branch ke fork-nya, lalu kirim **pull request** dari fork ke repo
+   asli yang menutup (closes) satu atau lebih issue.
 4. boleh juga buat **counter PR** terhadap PR lama — perbaiki dengan cara
    berbeda atau batasi cakupan perubahan.
 5. Setiap PR sebaiknya membawa tes regresi yang gagal sebelum perbaikan.
