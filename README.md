@@ -21,8 +21,17 @@ barang, ... 0 = Keluar). Memilih barang juga dengan nomor, bukan mengetik teks.
 Catatan: `keys()` pada `MyHashMap` tidak dijamin berurutan. Untuk urutan
 menaik pakai `AvlMap`.
 
-## Tugas
+## Peranmu
 
-Telaah issue dan PR. Untuk tiap PR, tentukan: terima, tolak, atau minta
-perubahan, dan dukung dengan bukti (tes yang gagal, kasus uji, atau
-penjelasan). Aturan struktur data buatan sendiri ada di `CONTRIBUTING.md`.
+Kamu adalah **kontributor**, bukan maintainer. Kamu tidak bisa merge atau menutup
+PR; repo dipegang dosen. Yang boleh kamu lakukan:
+
+1. **Perbaiki bug dengan PR sendiri.** Fork repo, buat branch dari `main`, perbaiki,
+   dan sertakan tes regresi. Ini yang paling bernilai.
+2. **Laporkan bug baru** lewat issue (OS, versi JDK, langkah, hasil).
+3. **Beri tanggapan di PR dan issue orang lain.** Kalau menurutmu sebuah PR bawaan
+   salah, bantahanmu harus membawa tes yang gagal di branch PR itu. Argumen tanpa
+   tes tidak dihitung.
+
+Yang dinilai: maksimal 5 PR milikmu yang terbaru. Aturan teknis ada di
+`CONTRIBUTING.md`.
