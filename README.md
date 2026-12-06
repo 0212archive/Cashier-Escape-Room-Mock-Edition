@@ -10,9 +10,18 @@ folder `prs/` (tiap PR punya branch bernama konvensional, mis.
 
 ## Posisi peserta
 
-Peserta adalah **kontributor biasa**, bukan maintainer. Tugasnya hanya
-menilai issue dan PR yang sudah ada — bukan memelihara repo atau memutuskan
-kebijakan repositori.
+Peserta adalah **kontributor biasa**, bukan maintainer. Tidak memelihara
+repo dan tidak memutuskan kebijakan repositori, tapi **berhak ngedit kode dan
+membuat pull request**.
+
+## Gameplay
+
+1. Buka issue di `issues/` atau lihat PR yang sudah ada di `prs/`.
+2. Clone repo, buat branch baru dari `main`, lalu edit kode dan tambah tes.
+3. Kirim **pull request** yang menutup (closes) satu atau lebih issue.
+4. boleh juga buat **counter PR** terhadap PR lama — perbaiki dengan cara
+   berbeda atau batasi cakupan perubahan.
+5. Setiap PR sebaiknya membawa tes regresi yang gagal sebelum perbaikan.
 
 ## Menjalankan
 
@@ -28,11 +37,20 @@ barang, ... 0 = Keluar). Memilih barang juga dengan nomor, bukan mengetik teks.
 Catatan: `keys()` pada `MyHashMap` tidak dijamin berurutan. Untuk urutan
 menaik pakai `AvlMap`.
 
+## Aturan kode
+
+Lengkapnya ada di `CONTRIBUTING.md`. Ringkasan:
+
+- Struktur data inti harus buatan sendiri. Tes melarang `HashMap`,
+  `TreeMap`, `Stack`, `ArrayDeque`, `LinkedList`, `Queue`, `Deque`, dan
+  sejenisnya di `src/main/java`.
+- Uang memakai `long` rupiah. Jangan pakai `double` atau `float`.
+- Output aplikasi ASCII saja dan memakai `"\n"` eksplisit.
+- Baca/tulis file selalu dengan `StandardCharsets.UTF_8`.
+
 ## Tugas
 
 Telaah issue dan PR. Untuk tiap PR, tentukan: terima, tolak, atau minta
 perubahan, dan dukung dengan bukti (tes yang gagal, kasus uji, atau
-penjelasan). Aturan struktur data buatan sendiri ada di `CONTRIBUTING.md`.
-
-Tidak perlu mengedit kode kecuali sebagai bukti bahwa PR gagal atau berhasil.
-Hasil ulasan disampaikan ke penguji test, tidak langsung di-repo ini.
+penjelasan). Hasil ulasan disampaikan ke penguji test, tidak langsung di-repo
+ini.
