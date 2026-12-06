@@ -50,10 +50,6 @@ Lengkapnya ada di `CONTRIBUTING.md`. Ringkasan:
 
 ## Tugas
 
-Telaah issue dan PR yang sudah ada. Untuk tiap PR, tentukan: terima, tolak,
-atau minta perubahan, dan dukung dengan bukti (tes yang gagal, kasus uji, atau
-penjelasan).
-
 Tugas nyata adalah ngedit kode: buat branch dari `main`, perbaiki bug, tambah
 tes, lalu kirim pull request yang menutup (closes) satu atau lebih issue. Boleh
 juga buat counter PR terhadap PR lama — perbaiki dengan cara berbeda atau
