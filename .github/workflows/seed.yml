@@ -1,5 +1,11 @@
 name: Seed issues dan PR
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      only_prs:
+        description: 'Hanya buat PR (issue sudah ada)'
+        type: boolean
+        default: false
 permissions:
   contents: read
   issues: write
@@ -13,6 +19,6 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - run: java Seed.java ${{ github.repository }}
+      - run: java Seed.java ${{ github.repository }} ${{ inputs.only_prs && '--only-prs' || '' }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

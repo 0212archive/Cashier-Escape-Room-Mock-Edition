@@ -16,6 +16,7 @@ import java.util.stream.Stream;
  *   java Seed.java OWNER/REPO            repo tertentu
  *   java Seed.java --create NAMA         buat repo baru (private), push semua branch, lalu seed
  *   opsi: --public  --force  --dry-run
+ *   --only-prs: lewati issue (pakai bila issue sudah terbuat tetapi PR gagal)
  */
 public class Seed {
     static boolean dry;
@@ -24,6 +25,7 @@ public class Seed {
         List<String> a = new ArrayList<>(Arrays.asList(args));
         dry = a.remove("--dry-run");
         boolean force = a.remove("--force");
+        boolean onlyPrs = a.remove("--only-prs");
         boolean pub = a.remove("--public");
         int ci = a.indexOf("--create");
         String create = null;
@@ -41,7 +43,7 @@ public class Seed {
         String base = dry ? "main"
                 : out("gh", "repo", "view", repo, "--json", "defaultBranchRef", "--jq", ".defaultBranchRef.name").trim();
 
-        if (!dry) {
+        if (!dry && !onlyPrs) {
             String existing = out("gh", "api", "repos/" + repo + "/issues?state=all&per_page=1", "--jq", "length").trim();
             if (!existing.equals("0") && !force) {
                 System.out.print("Repo " + repo + " sudah punya issue/PR. Nomor akan bergeser dan 'Closes #N' salah.\n"
@@ -51,7 +53,7 @@ public class Seed {
         }
 
         int n = 0;
-        for (Path f : files("issues", "ISSUE-")) {
+        for (Path f : onlyPrs ? new ArrayList<Path>() : files("issues", "ISSUE-")) {
             n++;
             String[] tb = parse(f);
             String url = createTarget(repo, new String[]{"issue", "create", "--title", tb[0]}, tb[1]);
