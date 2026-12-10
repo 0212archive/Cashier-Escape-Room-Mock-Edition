@@ -30,7 +30,7 @@ public class Cart {
     public void remove(String sku) {
         Integer q = lines.remove(sku);
         if (q == null) throw new NoSuchElementException("tidak ada di keranjang: " + sku);
-        history.push(new Op(sku, -1));
+        history.push(new Op(sku, -q));
     }
 
     /** Membatalkan operasi terakhir; false jika tidak ada riwayat. */
