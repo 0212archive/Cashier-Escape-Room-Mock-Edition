@@ -34,6 +34,7 @@ public class MyQueue<T> {
         T v = head.value;
         head = head.next;
         size--;
+        if (head == null) tail = null;
         return v;
     }
 
